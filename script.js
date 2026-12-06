@@ -1,6 +1,19 @@
 // Données de démonstration
 const dataSN4 = [
-    { categorie: "Géométrie analytique", titre: "Prouver un parallélogramme : Pente er Distances (2 méthodes)", pdf: "https://drive.google.com/file/d/17tPhR94jRdktAenCfXURORLbtvz7hY_Q/view?usp=sharing", youtube: "https://youtu.be/99SuRUuYTn8" }
+    { 
+      // SN4 - GEO ANAL - 03
+      "categorie": "Géométrie analytique", 
+      "titre": "Prouver un parallélogramme : Pente er Distances (2 méthodes)", 
+      "pdf": "https://drive.google.com/file/d/17tPhR94jRdktAenCfXURORLbtvz7hY_Q/view?usp=sharing", 
+      "youtube": "https://youtu.be/99SuRUuYTn8" 
+    },
+    { 
+      // SN4 - SE - 06
+      "categorie": "Système d'équations", 
+      "titre": "Méthode de substitution : résoudre 2 systèmes facilement", 
+      "pdf": "https://drive.google.com/file/d/1SVF8RHwgrVYedXX0AIMJVCmY6QNS4tk5/view?usp=sharing", 
+      "youtube": "https://youtu.be/yXsybbJCRuA" 
+    }
 ];
 
 const dataSN5 = [
@@ -35,7 +48,7 @@ const dataSN5 = [
   {
     // sn5-rational-03
     "categorie": "Fonctions",
-    "titre": "Équations et inéquations rationnelles | Exercices résolus",
+    "titre": "Fonction rationnelle | Exercices corrigés - Équations et inéquations",
     "pdf": "https://drive.google.com/file/d/1N_AlCRAqo_2iStPFNg3zmVRgFMEnlHgi/view?usp=sharing",
     "youtube": "https://youtu.be/r97bhwDPn60"
   },
@@ -45,6 +58,13 @@ const dataSN5 = [
     "titre": "Fonction valeur absolue : formes, paramètres et graphique",
     "pdf": "https://drive.google.com/file/d/1WuqLvGRmcD3Z6XF1D-BNi6HinHZa28vI/view?usp=sharing",
     "youtube": "https://youtu.be/ZREEVSmHLOA"
+  },
+  {
+    // sn5-abs-02
+    "categorie": "Fonctions",
+    "titre": "Fonction valeur absolue : trouver la règle à partir de points",
+    "pdf": "https://drive.google.com/file/d/1YS1kDcm_8DC-ckcwaj8i9vDc8JQfwV78/view?usp=sharing",
+    "youtube": "https://youtu.be/UMBRdb-iL3I"
   }
 ];
 
