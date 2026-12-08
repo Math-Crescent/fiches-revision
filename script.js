@@ -13,6 +13,13 @@ const dataSN4 = [
       "titre": "Méthode de substitution : résoudre 2 systèmes facilement", 
       "pdf": "https://drive.google.com/file/d/1SVF8RHwgrVYedXX0AIMJVCmY6QNS4tk5/view?usp=sharing", 
       "youtube": "https://youtu.be/yXsybbJCRuA" 
+    },
+    { 
+      // SN4 - GEO ANAL - 05
+      "categorie": "Géométrie analytique", 
+      "titre": "Forme symétrique d'une droite et droites parallèles", 
+      "pdf": "https://drive.google.com/file/d/19zwz4pllqoD3ob1xlPYjFuavp8SHT02e/view?usp=sharing", 
+      "youtube": "https://youtu.be/XKGpt1hbfw8" 
     }
 ];
 
@@ -65,6 +72,20 @@ const dataSN5 = [
     "titre": "Fonction valeur absolue : trouver la règle à partir de points",
     "pdf": "https://drive.google.com/file/d/1YS1kDcm_8DC-ckcwaj8i9vDc8JQfwV78/view?usp=sharing",
     "youtube": "https://youtu.be/UMBRdb-iL3I"
+  },
+  {
+    // sn5-abs-03
+    "categorie": "Fonctions",
+    "titre": "Résoudre des équations et inéquations avec valeur absolue",
+    "pdf": "https://drive.google.com/file/d/1OFXmF7Q7UelrWyAnk78Jq_plrAWFrJmv/view?usp=sharing",
+    "youtube": "https://youtu.be/-V1PeGQnI0o"
+  },
+  {
+    // sn5-sqrt-01
+    "categorie": "Fonctions",
+    "titre": "Fonction racine carrée  transformations et graphique",
+    "pdf": "https://drive.google.com/file/d/1b7xmbuafQLWY9yf6X2leUvLoNWNfSW2d/view?usp=sharing",
+    "youtube": "https://youtu.be/Sqbv8ADtQcY"
   }
 ];
 
